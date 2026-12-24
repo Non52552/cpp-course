@@ -3,7 +3,7 @@ using namespace std;
 #include <string>
 
 int main(){
-    cout << "Enter score end with 0: \n";
+    cout << "Enter score end with 0: ";
     int score;
     
     cin >> score;
